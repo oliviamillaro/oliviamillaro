@@ -1,5 +1,5 @@
 ### Olivia Millar
-> Helping people make sense of their data — from raw APIs to analytics-ready models
+> Helping people make sense of their data
 
 - **Data Engineering Consultant** at [The Information Lab](https://www.theinformationlab.co.uk/)
 - **Core Skills:** ELT Pipeline Design, Cloud Data Warehousing, Data Modelling & Testing (dbt / Medallion Architecture), Workflow Orchestration, API Ingestion, Data Visualisation
